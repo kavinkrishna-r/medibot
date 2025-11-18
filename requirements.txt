@@ -1,4 +1,5 @@
-sentence-transformers==2.2.2  #sentence-transformers used to creating embeddings
+huggingface_hub==0.19.4
+sentence-transformers==5.1.2  #sentence-transformers used to creating embeddings
 langchain
 flask
 pypdf
